@@ -14,9 +14,10 @@ Identifier les tables principales :Clients,Produits,Commandes
 Commandes_Produits (table de liaison pour les produits d’une commande)
 
 Définir les relations
-- Un client peut avoir plusieurs commandes → relation 1‑n
-- Une commande peut contenir plusieurs produits →
-relation n‑n
+- Un client peut passer plusieurs commandes,
+  mais chaque commande appartient à un seul client.
+- Une commande peut contenir plusieurs produits,
+  et un produit peut apparaître dans plusieurs commandes
 
 Etape 2 : Création de la base de données
 créer le fichier : create_table.sql
